@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card{
+            width: 500px;
+            border: 1px solid black;
+            padding: 20px;
+        }
+        label, input, button{
+            font-size: 35px;
+            padding: 8px;
+            margin: 5px 0;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+       <div><label for="login">Login</label></div>
+       <div><input type="text" name="" id="login"></div>
+       <div><label for="parol">Parol</label></div>
+       <div><input type="text" name="" id="parol"></div>
+       <button class="btn">Login</button>
+    </div>
+
+    <script>
+        function login(){
+             let login=document.querySelector("#login").value;
+            let parol=document.querySelector("#parol").value;
+            if(login=='admin' && parol==12345){
+                window.location.href='index.html'
+            }
+            else{
+                alert("Login yoki parol xato")
+            }
+
+        }
+        let btn=document.querySelector(".btn");
+        btn.addEventListener('click',login);
+
+       
+
+    </script>
+</body>
+</html>
